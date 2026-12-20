@@ -26,7 +26,8 @@ def output_path():
 
 
 def main():
-    # One line of text, ended with a newline, nothing extra.
+    # One line of text (151 of the 200 characters allowed),
+    # ended with a newline, nothing extra.
     path = output_path()
     os.makedirs(os.path.dirname(path), exist_ok=True)
     with open(path, "w", encoding="utf-8") as handle:
